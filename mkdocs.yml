@@ -1,0 +1,88 @@
+
+site_name: Notas de Aula em Profissão em Sistemas de Informação
+site_url: https://lasarojc.github.io/gsi009_notes
+site_description: Notas de aula do curso GSI009 da FACOM/UFU
+
+repo_url: https://github.com/lasarojc/gsi009_notes
+edit_uri: ""
+
+extra_javascript:
+        - https://unpkg.com/mermaid@10/dist/mermaid.min.js
+        - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+        - javascripts/mathjaxhelper.js
+
+extra_css:
+        - css/extra.css
+
+theme:
+        name: material
+        palette:
+           - scheme: default
+             toggle:
+                icon: material/toggle-switch-off-outline
+                name: Switch to dark mode
+                accent: deep orange
+                primary: blue grey
+           - scheme: slate
+             toggle:
+                icon: material/toggle-switch
+                name: Switch to light mode
+        language: pt
+        features:
+           - search.suggest
+           - search.highlight
+           - navigation.tracking
+
+markdown_extensions:
+        - toc:
+            toc_depth: 5
+        - attr_list
+        - admonition
+        - footnotes
+        - pymdownx.arithmatex:
+               generic: true
+        - pymdownx.betterem:
+               smart_enable: all
+        - pymdownx.caret
+        - pymdownx.critic
+        - pymdownx.details
+        - pymdownx.emoji:
+            emoji_index: !!python/name:material.extensions.emoji.twemoji
+            emoji_generator: !!python/name:material.extensions.emoji.to_svg
+        - pymdownx.highlight:
+             linenums: true
+             linenums_style: pymdownx-inline
+        - pymdownx.inlinehilite
+        - pymdownx.magiclink
+        - pymdownx.mark
+        - pymdownx.smartsymbols
+        - pymdownx.superfences:
+              custom_fences:
+                   - name: mermaid
+                     class: mermaid
+                     format: !!python/name:pymdownx.superfences.fence_div_format
+        - pymdownx.tasklist:
+            custom_checkbox: true
+        - pymdownx.tabbed:
+            alternate_style: true
+        - pymdownx.tilde
+        - pymdownx.keys
+
+copyright: "Copyright © 2021 Lásaro Camargos"
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/lasarojc/gsi009_notes
+      name: These notes on Github
+  analytics:
+    provider: google
+    property: G-65TK61CS8M
+  version:
+    provider: mike
+
+plugins:
+        - search
+
+nav:
+        - Início: index.md
